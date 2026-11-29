@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-11-29T07:15:29.629Z",
+  "updatedAt": "2026-11-29T08:01:42.259Z",
   "lastRefill": "2026-11-28T14:56:42+01:00",
   "nextRefill": null,
   "items": [
@@ -10,10 +10,10 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 5,
+      "quantity": 3,
       "category": "Hauptgerichte",
       "emoji": "🍖",
-      "updatedAt": "2026-11-29T07:15:29.484Z"
+      "updatedAt": "2026-11-29T08:01:42.255Z"
     },
     {
       "name": "Kalbsrahmbraten",
@@ -103,5 +103,5 @@
       "updatedAt": "2026-11-28T15:04:08.946Z"
     }
   ],
-  "checkedAt": "2026-11-29T07:36:51.249Z"
+  "checkedAt": "2026-11-29T08:01:42.259Z"
 }
