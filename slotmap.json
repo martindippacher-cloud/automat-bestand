@@ -6,7 +6,7 @@
     "13": "Blaukraut",
     "14": "Sauerbraten",
     "15": "Sauerbraten",
-    "16": "Kalbsrahmbraten-Anschnitte",
+    "16": "Sauerbraten-Anschnitte",
     "17": "Sauerbraten-Anschnitte",
     "18": "Kalbsrahmbraten",
     "19": "Kalbsrahmbraten",
@@ -23,14 +23,7 @@
     "31": "Kartoffelsalat-Sud",
     "32": "Nawinta Mineralwasser"
   },
-  "queue": {
-    "16": {
-      "after": "Kalbsrahmbraten-Anschnitte",
-      "next": "Sauerbraten-Anschnitte",
-      "qty": 1,
-      "since": "2026-11-30T11:18:52+01:00"
-    }
-  },
+  "queue": {},
   "history": [
     {
       "until": "2026-11-30T11:18:52+01:00",
@@ -45,6 +38,13 @@
           "name": "Blaukraut"
         }
       ]
+    },
+    {
+      "until": "2026-11-30T12:06:33+01:00",
+      "slots": {
+        "16": "Kalbsrahmbraten-Anschnitte"
+      },
+      "from": "2026-11-30T11:18:52+01:00"
     }
   ]
 }
