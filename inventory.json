@@ -2,27 +2,27 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-11-29T14:11:05.998Z",
-  "lastRefill": "2026-11-28T14:56:42+01:00",
+  "updatedAt": "2026-11-30T10:18:52.096Z",
+  "lastRefill": "2026-11-30T11:18:52+01:00",
   "nextRefill": null,
   "items": [
     {
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 0,
+      "quantity": 20,
       "category": "Hauptgerichte",
       "emoji": "🍖",
-      "updatedAt": "2026-11-29T12:11:07.463Z"
+      "updatedAt": "2026-11-30T10:18:52.030Z"
     },
     {
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 0,
+      "quantity": 11,
       "category": "Hauptgerichte",
       "emoji": "🥩",
-      "updatedAt": "2026-11-29T12:40:59.901Z"
+      "updatedAt": "2026-11-30T10:18:51.990Z"
     },
     {
       "name": "Wirsing",
@@ -44,11 +44,11 @@
     },
     {
       "name": "Sauerbraten-Anschnitte",
-      "fach": "16",
+      "fach": "17",
       "price": 6.9,
       "quantity": 0,
       "emoji": "🥩",
-      "updatedAt": "2026-11-19T12:11:36.232Z"
+      "updatedAt": "2026-11-30T10:18:51.675Z"
     },
     {
       "name": "Kartoffelsalat-Sud",
@@ -101,7 +101,25 @@
       "category": "Beilagen",
       "emoji": "🥟",
       "updatedAt": "2026-11-28T15:04:08.946Z"
+    },
+    {
+      "name": "Krenfleisch",
+      "fach": "20",
+      "price": 12.5,
+      "quantity": 7,
+      "category": "Hauptgerichte",
+      "emoji": "🍖",
+      "updatedAt": "2026-11-30T10:18:51.899Z"
+    },
+    {
+      "name": "Kalbsrahmbraten-Anschnitte",
+      "fach": "16",
+      "price": 6.9,
+      "quantity": 3,
+      "category": "Hauptgerichte",
+      "emoji": "🥩",
+      "updatedAt": "2026-11-30T10:18:51.946Z"
     }
   ],
-  "checkedAt": "2026-11-30T08:12:06.031Z"
+  "checkedAt": "2026-11-30T10:18:52.096Z"
 }

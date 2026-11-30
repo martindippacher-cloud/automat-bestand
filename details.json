@@ -216,7 +216,8 @@
     "krenfleisch": {
       "labelName": "Krenfleisch",
       "aliases": [
-        "Krenfleisch"
+        "Krenfleisch",
+        "Rindfleisch mit Kren"
       ],
       "icon": "icons/sauerbraten.svg",
       "weight": "360 g",
