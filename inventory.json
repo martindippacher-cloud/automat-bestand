@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-11-30T12:36:50.300Z",
+  "updatedAt": "2026-11-30T14:16:26.058Z",
   "lastRefill": "2026-11-30T11:18:52+01:00",
   "nextRefill": null,
   "items": [
@@ -10,7 +10,7 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 17,
+      "quantity": 16,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-11-30T10:18:52.030Z"
@@ -88,7 +88,7 @@
       "name": "Schmitt's Gerollte Klöße",
       "fach": "11",
       "price": 4,
-      "quantity": 1,
+      "quantity": 0,
       "category": "Beilagen",
       "emoji": "🥟",
       "updatedAt": "2026-11-29T11:09:45.176Z"
@@ -121,5 +121,5 @@
       "updatedAt": "2026-11-30T10:18:51.946Z"
     }
   ],
-  "checkedAt": "2026-11-30T12:36:50.300Z"
+  "checkedAt": "2026-11-30T14:16:26.058Z"
 }
