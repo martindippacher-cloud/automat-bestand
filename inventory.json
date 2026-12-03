@@ -2,8 +2,8 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-03T14:21:26.985Z",
-  "lastRefill": "2026-12-02T13:37:00+01:00",
+  "updatedAt": "2026-12-03T16:17:59.879Z",
+  "lastRefill": "2026-12-03T17:17:59+01:00",
   "nextRefill": null,
   "items": [
     {
@@ -62,9 +62,9 @@
       "name": "Salatdressing",
       "fach": "28",
       "price": 3,
-      "quantity": 0,
+      "quantity": 8,
       "emoji": "🥗",
-      "updatedAt": "2026-11-14T19:46:21.209Z"
+      "updatedAt": "2026-12-03T16:17:59.744Z"
     },
     {
       "name": "Löwenbräu 1747 Original",
@@ -121,5 +121,5 @@
       "updatedAt": "2026-12-02T12:37:00.317Z"
     }
   ],
-  "checkedAt": "2026-12-03T14:21:26.985Z"
+  "checkedAt": "2026-12-03T16:17:59.879Z"
 }
