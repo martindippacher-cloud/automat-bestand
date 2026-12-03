@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-03T08:00:30.926Z",
+  "updatedAt": "2026-12-03T08:16:25.135Z",
   "lastRefill": "2026-12-02T13:37:00+01:00",
   "nextRefill": null,
   "items": [
@@ -10,7 +10,7 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 13,
+      "quantity": 11,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-03T08:00:30.925Z"
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 14,
+      "quantity": 13,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2026-12-02T12:36:56.435Z"
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 18,
+      "quantity": 17,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-02T12:36:56.388Z"
@@ -37,7 +37,7 @@
       "name": "Blaukraut",
       "fach": "13",
       "price": 3,
-      "quantity": 2,
+      "quantity": 1,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-11-29T14:11:05.968Z"
@@ -106,7 +106,7 @@
       "name": "Krenfleisch",
       "fach": "20",
       "price": 12.5,
-      "quantity": 5,
+      "quantity": 4,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-11-30T10:18:51.899Z"
@@ -121,5 +121,5 @@
       "updatedAt": "2026-12-02T12:37:00.317Z"
     }
   ],
-  "checkedAt": "2026-12-03T08:00:30.926Z"
+  "checkedAt": "2026-12-03T08:16:25.135Z"
 }
