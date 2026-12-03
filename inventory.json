@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-03T12:20:35.261Z",
+  "updatedAt": "2026-12-03T14:21:26.985Z",
   "lastRefill": "2026-12-02T13:37:00+01:00",
   "nextRefill": null,
   "items": [
@@ -54,7 +54,7 @@
       "name": "Kartoffelsalat-Sud",
       "fach": "30",
       "price": 3.5,
-      "quantity": 9,
+      "quantity": 8,
       "emoji": "🥔",
       "updatedAt": "2026-11-29T11:09:45.140Z"
     },
@@ -121,5 +121,5 @@
       "updatedAt": "2026-12-02T12:37:00.317Z"
     }
   ],
-  "checkedAt": "2026-12-03T12:20:35.261Z"
+  "checkedAt": "2026-12-03T14:21:26.985Z"
 }
