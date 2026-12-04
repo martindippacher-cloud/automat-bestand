@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-04T11:57:57.788Z",
+  "updatedAt": "2026-12-04T13:28:19.102Z",
   "lastRefill": "2026-12-03T17:17:59+01:00",
   "nextRefill": null,
   "items": [
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 7,
+      "quantity": 6,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-02T12:36:56.388Z"
@@ -121,7 +121,7 @@
       "updatedAt": "2026-12-02T12:37:00.317Z"
     }
   ],
-  "checkedAt": "2026-12-04T13:07:58.044Z",
+  "checkedAt": "2026-12-04T13:28:19.102Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
