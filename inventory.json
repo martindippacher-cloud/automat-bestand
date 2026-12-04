@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-03T16:17:59.879Z",
+  "updatedAt": "2026-12-04T08:17:22.802Z",
   "lastRefill": "2026-12-03T17:17:59+01:00",
   "nextRefill": null,
   "items": [
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 12,
+      "quantity": 10,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2026-12-02T12:36:56.435Z"
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 16,
+      "quantity": 14,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-02T12:36:56.388Z"
@@ -121,5 +121,5 @@
       "updatedAt": "2026-12-02T12:37:00.317Z"
     }
   ],
-  "checkedAt": "2026-12-03T16:19:34.470Z"
+  "checkedAt": "2026-12-04T08:17:22.802Z"
 }
