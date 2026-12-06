@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-06T09:59:55.457Z",
+  "updatedAt": "2026-12-06T10:08:27.147Z",
   "lastRefill": "2026-12-05T22:23:49+01:00",
   "nextRefill": null,
   "items": [
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 8,
+      "quantity": 6,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2026-12-05T21:23:49.392Z"
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 3,
+      "quantity": 1,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-05T21:23:49.471Z"
@@ -97,7 +97,7 @@
       "name": "Schmitt's Qualitätskloßteig fix+fertig",
       "fach": "12",
       "price": 3,
-      "quantity": 1,
+      "quantity": 0,
       "category": "Beilagen",
       "emoji": "🥟",
       "updatedAt": "2026-11-28T15:04:08.946Z"
@@ -121,7 +121,7 @@
       "updatedAt": "2026-12-02T12:37:00.317Z"
     }
   ],
-  "checkedAt": "2026-12-06T09:59:55.457Z",
+  "checkedAt": "2026-12-06T10:08:27.147Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
