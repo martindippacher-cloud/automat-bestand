@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-06T16:24:04.021Z",
+  "updatedAt": "2026-12-10T07:15:58.817Z",
   "lastRefill": "2026-12-05T22:23:49+01:00",
   "nextRefill": null,
   "items": [
@@ -70,7 +70,7 @@
       "name": "Löwenbräu 1747 Original",
       "fach": "26",
       "price": 2.5,
-      "quantity": 6,
+      "quantity": 4,
       "category": "Getränke",
       "emoji": "🍺",
       "updatedAt": "2026-11-08T07:50:51.459Z"
@@ -121,7 +121,7 @@
       "updatedAt": "2026-12-02T12:37:00.317Z"
     }
   ],
-  "checkedAt": "2026-12-09T16:10:35.405Z",
+  "checkedAt": "2026-12-10T07:15:58.817Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
