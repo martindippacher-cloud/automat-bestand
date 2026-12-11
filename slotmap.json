@@ -6,7 +6,7 @@
     "13": "Blaukraut",
     "14": "Sauerbraten",
     "15": "Sauerbraten",
-    "16": "Kalbsrahmbraten-Anschnitte",
+    "16": "Rinderrouladen",
     "17": "Sauerbraten-Anschnitte",
     "18": "Kalbsrahmbraten",
     "19": "Kalbsrahmbraten",
@@ -52,6 +52,13 @@
       "slots": {
         "16": "Sauerbraten-Anschnitte"
       }
+    },
+    {
+      "until": "2026-12-11T09:14:54+01:00",
+      "slots": {
+        "16": "Kalbsrahmbraten-Anschnitte"
+      },
+      "from": "2026-12-02T13:36:56+01:00"
     }
   ]
 }
