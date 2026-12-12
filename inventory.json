@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-12T10:59:18.159Z",
+  "updatedAt": "2026-12-12T11:14:53.233Z",
   "lastRefill": "2026-12-11T09:26:23+01:00",
   "nextRefill": null,
   "items": [
@@ -10,7 +10,7 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 10,
+      "quantity": 9,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-11T08:14:54.879Z"
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 8,
+      "quantity": 7,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2026-12-11T08:14:54.803Z"
@@ -130,7 +130,7 @@
       "updatedAt": "2026-12-11T08:14:54.969Z"
     }
   ],
-  "checkedAt": "2026-12-12T10:59:18.159Z",
+  "checkedAt": "2026-12-12T11:14:53.233Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
