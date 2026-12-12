@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-12T12:32:18.405Z",
+  "updatedAt": "2026-12-12T13:06:56.438Z",
   "lastRefill": "2026-12-11T09:26:23+01:00",
   "nextRefill": null,
   "items": [
@@ -10,7 +10,7 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 9,
+      "quantity": 8,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-11T08:14:54.879Z"
@@ -54,7 +54,7 @@
       "name": "Kartoffelsalat-Sud",
       "fach": "30",
       "price": 3.5,
-      "quantity": 6,
+      "quantity": 5,
       "emoji": "🥔",
       "updatedAt": "2026-11-29T11:09:45.140Z"
     },
@@ -62,7 +62,7 @@
       "name": "Salatdressing",
       "fach": "28",
       "price": 3,
-      "quantity": 4,
+      "quantity": 1,
       "emoji": "🥗",
       "updatedAt": "2026-12-03T16:17:59.744Z"
     },
@@ -130,7 +130,7 @@
       "updatedAt": "2026-12-11T08:14:54.969Z"
     }
   ],
-  "checkedAt": "2026-12-12T12:53:14.003Z",
+  "checkedAt": "2026-12-12T13:06:56.438Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
