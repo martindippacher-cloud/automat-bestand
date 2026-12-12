@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-11T16:10:04.400Z",
+  "updatedAt": "2026-12-12T07:08:37.095Z",
   "lastRefill": "2026-12-11T09:26:23+01:00",
   "nextRefill": null,
   "items": [
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 13,
+      "quantity": 12,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-11T08:14:54.924Z"
@@ -106,7 +106,7 @@
       "name": "Krenfleisch",
       "fach": "20",
       "price": 12.5,
-      "quantity": 1,
+      "quantity": 0,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-11T08:26:23.414Z"
@@ -124,13 +124,13 @@
       "name": "Rinderrouladen",
       "fach": "16",
       "price": 12.5,
-      "quantity": 1,
+      "quantity": 0,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-11T08:14:54.969Z"
     }
   ],
-  "checkedAt": "2026-12-11T19:36:07.209Z",
+  "checkedAt": "2026-12-12T07:08:37.095Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
