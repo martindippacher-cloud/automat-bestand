@@ -10,7 +10,7 @@
     "17": "Sauerbraten-Anschnitte",
     "18": "Kalbsrahmbraten",
     "19": "Kalbsrahmbraten",
-    "20": "Kalbsrahmbraten-Anschnitte",
+    "20": "Krenfleisch",
     "21": "Kalbsrahmbraten",
     "22": "Wirsing",
     "23": "Wirsing",
@@ -79,6 +79,13 @@
       "from": "2026-12-16T13:31:09+01:00",
       "slots": {
         "16": "Sauerbraten-Anschnitte"
+      }
+    },
+    {
+      "until": "2026-12-22T13:46:31+01:00",
+      "from": "2026-12-16T13:58:48+01:00",
+      "slots": {
+        "20": "Kalbsrahmbraten-Anschnitte"
       }
     }
   ]
