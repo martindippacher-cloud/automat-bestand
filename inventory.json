@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-22T13:24:10.727Z",
+  "updatedAt": "2026-12-22T14:19:26.878Z",
   "lastRefill": "2026-12-22T13:46:32+01:00",
   "nextRefill": null,
   "items": [
@@ -10,7 +10,7 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 7,
+      "quantity": 5,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-22T13:24:10.726Z"
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 14,
+      "quantity": 11,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-22T12:46:32.044Z"
@@ -130,7 +130,7 @@
       "updatedAt": "2026-12-11T08:14:54.969Z"
     }
   ],
-  "checkedAt": "2026-12-22T13:24:10.727Z",
+  "checkedAt": "2026-12-22T14:19:26.878Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
