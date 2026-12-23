@@ -1,6 +1,7 @@
 {
   "comment": "Vensoft-Fachnummer (MDB Wahl) -> Artikelname auf der Kundenseite. Vensoft-Produktnamen sind nicht verlaesslich, daher zaehlt nur das Fach. 'history' haelt fruehere Zuordnungen (until inklusiv), 'queue' schaltet ein Fach automatisch um, sobald der aktuelle Artikel auf 0 faellt.",
   "slots": {
+    "10": "Schmitt's Gerollte Klöße",
     "11": "Schmitt's Gerollte Klöße",
     "12": "Schmitt's Qualitätskloßteig fix+fertig",
     "13": "Blaukraut",
