@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-23T14:19:09.393Z",
+  "updatedAt": "2026-12-23T16:10:03.648Z",
   "lastRefill": "2026-12-23T12:52:44+01:00",
   "nextRefill": null,
   "items": [
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 12,
+      "quantity": 11,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-23T12:15:14.652Z"
@@ -54,7 +54,7 @@
       "name": "Kartoffelsalat-Sud",
       "fach": "30",
       "price": 3.5,
-      "quantity": 12,
+      "quantity": 11,
       "emoji": "🥔",
       "updatedAt": "2026-12-23T11:52:44.533Z"
     },
@@ -62,7 +62,7 @@
       "name": "Salatdressing",
       "fach": "28",
       "price": 3,
-      "quantity": 13,
+      "quantity": 9,
       "emoji": "🥗",
       "updatedAt": "2026-12-23T11:52:44.591Z"
     },
@@ -106,7 +106,7 @@
       "name": "Krenfleisch",
       "fach": "20",
       "price": 12.5,
-      "quantity": 7,
+      "quantity": 5,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-22T12:46:31.955Z"
@@ -139,7 +139,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-23T14:19:09.393Z",
+  "checkedAt": "2026-12-23T16:10:03.648Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
