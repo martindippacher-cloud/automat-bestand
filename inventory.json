@@ -2,8 +2,8 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-23T11:23:09.312Z",
-  "lastRefill": "2026-12-23T12:23:09+01:00",
+  "updatedAt": "2026-12-23T11:52:44.753Z",
+  "lastRefill": "2026-12-23T12:52:44+01:00",
   "nextRefill": null,
   "items": [
     {
@@ -54,26 +54,26 @@
       "name": "Kartoffelsalat-Sud",
       "fach": "30",
       "price": 3.5,
-      "quantity": 0,
+      "quantity": 12,
       "emoji": "🥔",
-      "updatedAt": "2026-11-29T11:09:45.140Z"
+      "updatedAt": "2026-12-23T11:52:44.533Z"
     },
     {
       "name": "Salatdressing",
       "fach": "28",
       "price": 3,
-      "quantity": 0,
+      "quantity": 13,
       "emoji": "🥗",
-      "updatedAt": "2026-12-03T16:17:59.744Z"
+      "updatedAt": "2026-12-23T11:52:44.591Z"
     },
     {
       "name": "Löwenbräu 1747 Original",
       "fach": "26",
       "price": 2.5,
-      "quantity": 0,
+      "quantity": 6,
       "category": "Getränke",
       "emoji": "🍺",
-      "updatedAt": "2026-12-12T12:32:18.403Z"
+      "updatedAt": "2026-12-23T11:52:44.647Z"
     },
     {
       "name": "Nawinta Mineralwasser",
@@ -128,9 +128,18 @@
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-11T08:14:54.969Z"
+    },
+    {
+      "name": "St. GeorgenBräu Alkoholfrei",
+      "fach": "27",
+      "price": 2.5,
+      "quantity": 4,
+      "category": "Getränke",
+      "emoji": "🍺",
+      "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-23T11:23:09.312Z",
+  "checkedAt": "2026-12-23T11:52:44.753Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }

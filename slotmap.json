@@ -16,7 +16,7 @@
     "23": "Wirsing",
     "24": "Blaukraut",
     "26": "Löwenbräu 1747 Original",
-    "27": "Löwenbräu 1747 Original",
+    "27": "St. GeorgenBräu Alkoholfrei",
     "28": "Salatdressing",
     "29": "Salatdressing",
     "30": "Kartoffelsalat-Sud",
@@ -86,6 +86,12 @@
       "from": "2026-12-16T13:58:48+01:00",
       "slots": {
         "20": "Kalbsrahmbraten-Anschnitte"
+      }
+    },
+    {
+      "until": "2026-12-23T12:52:44+01:00",
+      "slots": {
+        "27": "Löwenbräu 1747 Original"
       }
     }
   ]
