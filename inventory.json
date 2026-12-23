@@ -2,18 +2,18 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-23T19:30:18.054Z",
-  "lastRefill": "2026-12-23T20:23:43+01:00",
+  "updatedAt": "2026-12-23T19:31:49.825Z",
+  "lastRefill": "2026-12-23T20:31:49+01:00",
   "nextRefill": null,
   "items": [
     {
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 0,
+      "quantity": 5,
       "category": "Hauptgerichte",
       "emoji": "🍖",
-      "updatedAt": "2026-12-22T13:24:10.726Z"
+      "updatedAt": "2026-12-23T19:31:49.715Z"
     },
     {
       "name": "Kalbsrahmbraten",
@@ -98,10 +98,10 @@
       "name": "Krenfleisch",
       "fach": "20",
       "price": 12.5,
-      "quantity": 4,
+      "quantity": 10,
       "category": "Hauptgerichte",
       "emoji": "🍖",
-      "updatedAt": "2026-12-23T16:30:58.863Z"
+      "updatedAt": "2026-12-23T19:31:49.767Z"
     },
     {
       "name": "St. GeorgenBräu Alkoholfrei",
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-23T19:30:18.054Z",
+  "checkedAt": "2026-12-23T19:31:49.825Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
