@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-25T12:07:43.853Z",
+  "updatedAt": "2026-12-25T12:21:16.149Z",
   "lastRefill": "2026-12-23T20:31:49+01:00",
   "nextRefill": null,
   "items": [
@@ -80,7 +80,7 @@
       "name": "Schmitt's Gerollte Klöße",
       "fach": "10",
       "price": 4,
-      "quantity": 7,
+      "quantity": 6,
       "category": "Beilagen",
       "emoji": "🥟",
       "updatedAt": "2026-12-24T07:11:32.291Z"
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-25T12:07:43.853Z",
+  "checkedAt": "2026-12-25T12:21:16.149Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
