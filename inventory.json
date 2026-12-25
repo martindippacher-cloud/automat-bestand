@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-25T08:35:36.652Z",
+  "updatedAt": "2026-12-25T10:51:21.916Z",
   "lastRefill": "2026-12-23T20:31:49+01:00",
   "nextRefill": null,
   "items": [
@@ -10,7 +10,7 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 1,
+      "quantity": 0,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-23T19:31:49.715Z"
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 19,
+      "quantity": 18,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2026-12-24T07:11:32.192Z"
@@ -37,7 +37,7 @@
       "name": "Blaukraut",
       "fach": "13",
       "price": 3,
-      "quantity": 6,
+      "quantity": 5,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-23T19:04:01.088Z"
@@ -80,7 +80,7 @@
       "name": "Schmitt's Gerollte Klöße",
       "fach": "10",
       "price": 4,
-      "quantity": 8,
+      "quantity": 7,
       "category": "Beilagen",
       "emoji": "🥟",
       "updatedAt": "2026-12-24T07:11:32.291Z"
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-25T10:37:24.800Z",
+  "checkedAt": "2026-12-25T10:51:21.916Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
