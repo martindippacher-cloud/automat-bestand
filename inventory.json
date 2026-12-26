@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-26T15:09:15.323Z",
+  "updatedAt": "2026-12-26T19:38:25.998Z",
   "lastRefill": "2026-12-23T20:31:49+01:00",
   "nextRefill": null,
   "items": [
@@ -54,7 +54,7 @@
       "name": "Salatdressing",
       "fach": "28",
       "price": 3,
-      "quantity": 6,
+      "quantity": 5,
       "emoji": "🥗",
       "updatedAt": "2026-12-23T11:52:44.591Z"
     },
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-26T19:18:46.993Z",
+  "checkedAt": "2026-12-26T19:38:25.998Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
