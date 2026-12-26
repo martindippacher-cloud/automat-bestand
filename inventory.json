@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-26T14:13:38.186Z",
+  "updatedAt": "2026-12-26T15:09:15.323Z",
   "lastRefill": "2026-12-23T20:31:49+01:00",
   "nextRefill": null,
   "items": [
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 10,
+      "quantity": 9,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2026-12-24T07:11:32.192Z"
@@ -98,7 +98,7 @@
       "name": "Krenfleisch",
       "fach": "20",
       "price": 12.5,
-      "quantity": 7,
+      "quantity": 6,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-24T07:11:32.249Z"
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-26T14:54:46.926Z",
+  "checkedAt": "2026-12-26T15:09:15.323Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
