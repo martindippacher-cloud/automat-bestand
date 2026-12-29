@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-29T10:14:13.196Z",
+  "updatedAt": "2026-12-29T10:26:10.564Z",
   "lastRefill": "2026-12-23T20:31:49+01:00",
   "nextRefill": null,
   "items": [
@@ -22,7 +22,7 @@
       "quantity": 6,
       "category": "Hauptgerichte",
       "emoji": "🥩",
-      "updatedAt": "2026-12-24T07:11:32.192Z"
+      "updatedAt": "2026-12-29T10:26:10.480Z"
     },
     {
       "name": "Wirsing",
@@ -101,7 +101,7 @@
       "quantity": 3,
       "category": "Hauptgerichte",
       "emoji": "🍖",
-      "updatedAt": "2026-12-24T07:11:32.249Z"
+      "updatedAt": "2026-12-29T10:26:10.564Z"
     },
     {
       "name": "St. GeorgenBräu Alkoholfrei",
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-29T10:14:13.196Z",
+  "checkedAt": "2026-12-29T10:26:10.564Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
