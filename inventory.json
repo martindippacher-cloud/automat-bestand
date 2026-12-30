@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2026-12-30T10:10:15.035Z",
+  "updatedAt": "2026-12-30T12:16:31.572Z",
   "lastRefill": "2026-12-29T11:38:29+01:00",
   "nextRefill": null,
   "items": [
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 10,
+      "quantity": 6,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2026-12-29T10:26:19.374Z"
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 15,
+      "quantity": 14,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-29T10:38:29.151Z"
@@ -37,7 +37,7 @@
       "name": "Blaukraut",
       "fach": "13",
       "price": 3,
-      "quantity": 4,
+      "quantity": 3,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2026-12-29T10:38:29.206Z"
@@ -80,7 +80,7 @@
       "name": "Schmitt's Gerollte Klöße",
       "fach": "10",
       "price": 4,
-      "quantity": 2,
+      "quantity": 1,
       "category": "Beilagen",
       "emoji": "🥟",
       "updatedAt": "2026-12-29T10:29:18.136Z"
@@ -98,7 +98,7 @@
       "name": "Krenfleisch",
       "fach": "20",
       "price": 12.5,
-      "quantity": 3,
+      "quantity": 0,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2026-12-29T10:26:19.422Z"
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2026-12-30T10:10:15.035Z",
+  "checkedAt": "2026-12-30T12:16:31.572Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
