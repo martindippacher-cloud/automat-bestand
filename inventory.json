@@ -2,7 +2,7 @@
   "machineName": "Gaststätte Dippacher Speisen Automat",
   "location": "",
   "example": false,
-  "updatedAt": "2027-01-02T12:55:52.126Z",
+  "updatedAt": "2027-01-02T14:25:57.087Z",
   "lastRefill": "2027-01-02T13:39:02+01:00",
   "nextRefill": null,
   "items": [
@@ -10,7 +10,7 @@
       "name": "Sauerbraten",
       "fach": "14",
       "price": 10.5,
-      "quantity": 16,
+      "quantity": 12,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2027-01-02T12:39:02.108Z"
@@ -19,7 +19,7 @@
       "name": "Kalbsrahmbraten",
       "fach": "18",
       "price": 11,
-      "quantity": 2,
+      "quantity": 1,
       "category": "Hauptgerichte",
       "emoji": "🥩",
       "updatedAt": "2027-01-02T12:39:02.180Z"
@@ -28,7 +28,7 @@
       "name": "Wirsing",
       "fach": "22",
       "price": 4.9,
-      "quantity": 15,
+      "quantity": 14,
       "category": "Beilagen",
       "emoji": "🥬",
       "updatedAt": "2027-01-01T16:15:49.556Z"
@@ -98,7 +98,7 @@
       "name": "Krenfleisch",
       "fach": "20",
       "price": 12.5,
-      "quantity": 5,
+      "quantity": 3,
       "category": "Hauptgerichte",
       "emoji": "🍖",
       "updatedAt": "2027-01-02T12:39:02.231Z"
@@ -113,7 +113,7 @@
       "updatedAt": "2026-12-23T11:52:44.694Z"
     }
   ],
-  "checkedAt": "2027-01-02T14:09:12.182Z",
+  "checkedAt": "2027-01-02T14:25:57.087Z",
   "announcement": "ℹ️ Vom 7. bis 13. Dezember hat unsere Gaststätte geschlossen. In dieser Woche wird der Automat nicht regelmäßig befüllt, wir können also leider nicht sagen, wann es wieder frische Ware gibt. Der Bestand hier zeigt aber weiterhin live, was gerade drin ist.",
   "announcementUntil": "2026-12-14T00:00:00+01:00"
 }
